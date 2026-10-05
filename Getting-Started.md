@@ -20,6 +20,10 @@ is verifiable in the repository:
 
 ---
 
+![Studio after a first run](images/studio-launcher.png)
+
+<sub>The Studio once the installation is healthy: a completed run, its duration and the result summary.</sub>
+
 ## 1. The three paths at a glance
 
 | Path | One-line start | You need | Best for |

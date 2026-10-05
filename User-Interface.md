@@ -20,6 +20,12 @@ Sources: `src/insilico_trial_mas/ui/` (`dashboard.py`, `studio.py`, `charts.py`,
 
 ## 1. The readout dashboard
 
+![Dashboard overview](images/dashboard-overview.png)
+
+<sub>The opening screen of a generated readout: primary endpoint with its confidence
+interval, responder rate, safety signals and the CONSORT-style disposition, captured
+by `scripts/capture_media.py` from a 400-patient, 6-visit demo run.</sub>
+
 ### Generation
 
 ```bash
@@ -86,7 +92,43 @@ works without a server:
 
 ---
 
+### Screens
+
+| Screen | What a reviewer gets | Capture |
+| --- | --- | --- |
+| Overview | KPI strip, primary endpoint with 95 % CI, responder rate, forest plot, disposition, DSMB signals | `images/dashboard-overview.png` |
+| Efficacy | Per-arm summaries, dose-response, comparison table, mean trajectories, exposure | `images/dashboard-efficacy.png` |
+| Safety | AE heatmap by arm and term, CTCAE grade distribution, risk differences, stopping-rule monitors | `images/dashboard-safety.png` |
+| Patients | Searchable digital twins with per-visit trajectories and verbatim persona reports | `images/dashboard-patients.png` |
+| Reproducibility | Protocol and model digests, seed, environment, data-quality audit, replay command | `images/dashboard-reproducibility.png` |
+| Lineage and traces | Agent to table to report graph, token and latency distributions, Mermaid source | `images/dashboard-lineage.png` |
+
+![Efficacy](images/dashboard-efficacy.png)
+
+<sub>The efficacy screen: arm summaries, the dose-response relationship and the
+comparison table with effect sizes, intervals, p-values and Benjamini-Hochberg
+q-values.</sub>
+
+![Safety](images/dashboard-safety.png)
+
+<sub>The safety screen: adverse events by arm and MedDRA-style term, CTCAE grade
+distribution and the threshold monitors behind every Data Safety Monitoring Board
+rule.</sub>
+
+---
+
 ## 2. The live Studio
+
+![Studio launcher](images/studio-launcher.png)
+
+<sub>The Studio after a completed run: the form that launches the real pipeline, the
+run list with its progress bar and the result summary. The recording below was made
+from the live application.</sub>
+
+![Studio walkthrough](images/demo-tour.gif)
+
+<sub>Studio launch, phase progress and the generated readout, captured frame by frame
+([`scripts/capture_media.py`](https://github.com/SergeyGer/InSilicoTrial_MAS/blob/main/scripts/capture_media.py)).</sub>
 
 ```bash
 insilico-trial studio --config conf/simulation_local.yaml --port 8765

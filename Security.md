@@ -54,8 +54,8 @@ setup and an advanced workflow cannot both run.
 ## 3. Triage: what was found and how it was resolved
 
 `docs/SECURITY_NOTES.md` records the last full triage in the repository rather than only in
-the alert UI: **21 open alerts, 20 fixed in code, 1 dismissed as a false positive with a
-written rationale**. Grouping follows the alert numbers CodeQL assigned.
+the alert UI: **24 alerts over the project's history — 23 fixed in code, 1 dismissed as
+a false positive with a written rationale**. Grouping follows the alert numbers CodeQL assigned.
 
 | Alerts | Query | Locations | Resolution |
 | --- | --- | --- | --- |
