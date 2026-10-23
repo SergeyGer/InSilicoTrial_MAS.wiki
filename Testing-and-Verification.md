@@ -1,5 +1,9 @@
 # Testing and Verification
 
+> **Audience** · developers, reviewers
+> **Answers** · test strategy, CI gates and what each check proves
+> **Verified** · 2026-10-23, v1.0.0 — see the [documentation map](Documentation-Map)
+
 The platform makes strong claims — bit-identical engines, reproducible trials, clinically
 plausible output, an LLM outage that cannot destroy a run. Each claim has a designated test or
 script, and the mapping is kept in three places so it cannot quietly rot:

@@ -1,38 +1,38 @@
 **[InSilicoTrial MAS](Home)**
 
+[Documentation map](Documentation-Map) · [FAQ](FAQ) · [Glossary](Glossary)
+
 ---
 
-**Start here**
+**Start**
+
 * [Getting Started](Getting-Started)
 * [Docker and Compose](Docker-and-Compose)
 * [Configuration and Credentials](Configuration-and-Credentials)
-* [FAQ](FAQ)
-* [Glossary](Glossary)
 
-**The science**
+**Understand the science**
+
 * [Why Agents](Why-Agents)
 * [Agents](Agents)
 * [Pharmacology and Models](Pharmacology-and-Models)
 * [Statistics and Readouts](Statistics-and-Readouts)
 * [Data Model](Data-Model)
+* [Reproducibility](Reproducibility)
 
-**The platform**
+**Operate the platform**
+
 * [Architecture](Architecture)
 * [Engines and Scaling](Engines-and-Scaling)
-* [Reproducibility](Reproducibility)
-* [LLM Integration](LLM-Integration)
-* [User Interface](User-Interface)
-
-**Operations**
 * [Deployment on Databricks and AWS](Deployment-Databricks-AWS)
 * [Observability and Troubleshooting](Observability-and-Troubleshooting)
+* [User Interface](User-Interface)
+* [LLM Integration](LLM-Integration)
 
-**Assurance**
+**Assurance and project**
+
 * [Testing and Verification](Testing-and-Verification)
 * [Security](Security)
 * [Ethics and Limitations](Ethics-and-Limitations)
-
-**Project**
 * [Roadmap](Roadmap)
 * [Contributing and Development](Contributing-and-Development)
 
@@ -40,5 +40,5 @@
 
 [Repository](https://github.com/SergeyGer/InSilicoTrial_MAS) ·
 [README](https://github.com/SergeyGer/InSilicoTrial_MAS#readme) ·
-[Issues](https://github.com/SergeyGer/InSilicoTrial_MAS/issues) ·
-[Discussions](https://github.com/SergeyGer/InSilicoTrial_MAS/discussions)
+[LLM quality](https://github.com/SergeyGer/InSilicoTrial_MAS/blob/main/docs/LLM_QUALITY.md) ·
+[Issues](https://github.com/SergeyGer/InSilicoTrial_MAS/issues)

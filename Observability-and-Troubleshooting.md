@@ -1,5 +1,9 @@
 # Observability and Troubleshooting
 
+> **Audience** · operators
+> **Answers** · logs, metrics, failure signatures and their fixes
+> **Verified** · 2026-10-23, v1.0.0 — see the [documentation map](Documentation-Map)
+
 The platform produces four observability surfaces, each aimed at a different question:
 
 | Surface | Question it answers | Where |
@@ -67,7 +71,7 @@ insilico-trial env-check --json | jq '.recommended_backend'
 `engine/checklist.py::inspect_environment(config)` returns an `EnvironmentReport` and
 `EnvironmentReport.render()` prints it:
 
-```
+```text
 InSilicoTrial MAS - environment checklist
   python            : 3.12.3 (Linux 6.8.0)
   cpu / memory      : 8 cores / 31.3 GB
@@ -164,7 +168,7 @@ insilico-trial traces --path <file> --tree <trace-id> --json
 
 `--tree first` prints a readable hierarchy:
 
-```
+```text
 - patient_agent[PT-000123] [AGENT] 412 ms
   - llm_call [LLM] 388 ms tokens in/out 214/63
 ```

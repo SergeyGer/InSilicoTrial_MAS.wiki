@@ -1,5 +1,9 @@
 # Architecture
 
+> **Audience** · developers, architects
+> **Answers** · components, engines, storage and deployment shape
+> **Verified** · 2026-10-23, v1.0.0 — see the [documentation map](Documentation-Map)
+
 This page describes the layering of InSilicoTrial MAS end to end at package version
 `1.0.0` (`src/insilico_trial_mas/version.py`): entry points, orchestration, the agent
 layer, the execution engines, storage, governance and reporting. Every class, module and

@@ -1,5 +1,9 @@
 # LLM Integration
 
+> **Audience** · developers
+> **Answers** · providers, prompts, caching, cost and failure handling
+> **Verified** · 2026-10-23, v1.0.0 — see the [documentation map](Documentation-Map)
+
 A language model is used in exactly one place in this platform: to give a Synthetic
 Patient Persona Agent a voice for its symptoms in one epoch. Nothing that determines a
 number goes through a model. This page covers that boundary, the provider abstraction, the
@@ -103,13 +107,14 @@ affected rows in `llm_error`; it does not abort a 10,000-patient simulation.
 `llm/prompts.py` owns both halves of the contract. The system prompt is deliberately
 narrow:
 
-```
+```text
 You are a synthetic patient persona inside a validated in-silico clinical trial.
 You are NOT a physician and you never give medical advice.
 Stay strictly in character: report only symptoms consistent with your phenotype,
 your medical history and the exposure described to you.
 Answer with a single JSON object and nothing else.
 ```
+
 (the exact `PATIENT_PERSONA_SYSTEM_PROMPT` string)
 
 The user template (`PATIENT_PERSONA_TEMPLATE`) supplies age, sex, BMI, medical history
@@ -199,7 +204,7 @@ It counts `calls`, `cache_hits`, `failures`, `retries`, `fallbacks`, `tokens_in`
 `tokens_out`, tracks `latency_ms_total` and `latency_ms_max`, and exposes `mean_latency_ms`
 and an `as_dict()` with the MLflow-friendly key set:
 
-```
+```text
 llm_calls, llm_cache_hits, llm_failures, llm_retries, llm_fallbacks,
 llm_tokens_in, llm_tokens_out, llm_mean_latency_ms, llm_max_latency_ms
 ```

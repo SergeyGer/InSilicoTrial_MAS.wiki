@@ -1,5 +1,9 @@
 # Ethics and Limitations
 
+> **Audience** · everyone
+> **Answers** · responsible use, synthetic data and what the results may not be used for
+> **Verified** · 2026-10-23, v1.0.0 — see the [documentation map](Documentation-Map)
+
 InSilicoTrial MAS is a **trial-design decision-support simulator**. It builds a synthetic
 cohort, runs a protocol against it and returns an auditable readout — dose selection, sample
 size, endpoint and stopping-rule trade-offs. It is not clinical evidence, not a medical

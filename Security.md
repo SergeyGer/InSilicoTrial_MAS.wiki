@@ -1,5 +1,9 @@
 # Security
 
+> **Audience** · security reviewers
+> **Answers** · threat model, secrets, dependencies and scanning
+> **Verified** · 2026-10-23, v1.0.0 — see the [documentation map](Documentation-Map)
+
 InSilicoTrial MAS simulates clinical trials over **fully synthetic cohorts**. That removes
 the usual PHI blast radius, but it does not make the system harmless: it can hold AWS,
 Databricks, Bedrock and OpenAI credentials, and it generates narrative text that reads like
@@ -185,9 +189,9 @@ Related deployment guidance lives in [Docker-and-Compose](Docker-and-Compose) an
 | `.env.example` stays in sync | `test_credential_sources_are_documented_in_the_template` fails if discovery reads a variable the template does not mention |
 | Cloud-native identity preferred | On Databricks the cluster instance profile / IAM role and the Unity Catalog storage credential grant S3 and Bedrock access without any long-lived key |
 | Secret scope when keys are unavoidable | Terraform provisions `databricks_secret_scope.llm` (`insilico-llm`) backed by **AWS Secrets Manager**, so nothing sensitive lands in Terraform state (`terraform/service_principals.tf`) |
-| Unity Catalog privilege separation | Each agent role has its own service principal: protocol agent → bronze, patient agent → silver, biostatistician agent → gold, plus a read-only `simulation_readers` group (`terraform/unity_catalog.tf`, `terraform/service_principals.tf`) | A leaked LLM key cannot read the clinical tables; Unity Catalog lineage and the audit log attribute every write to the agent that made it |
-| Least-privilege service principals | `allow_cluster_create = false`, `allow_instance_pool_create = false` | Agent identities cannot start compute |
-| Operator guidance | `TERRAFORM`/`CONFIGURATION` guidance and the hardening checklist in `SECURITY.md` | See [Configuration-and-Credentials](Configuration-and-Credentials) |
+| Unity Catalog privilege separation | Each agent role has its own service principal: protocol agent → bronze, patient agent → silver, biostatistician agent → gold, plus a read-only `simulation_readers` group (`terraform/unity_catalog.tf`, `terraform/service_principals.tf`). A leaked LLM key cannot read the clinical tables; Unity Catalog lineage and the audit log attribute every write to the agent that made it |
+| Least-privilege service principals | `allow_cluster_create = false`, `allow_instance_pool_create = false` — agent identities cannot start compute |
+| Operator guidance | `TERRAFORM`/`CONFIGURATION` guidance and the hardening checklist in `SECURITY.md`; see [Configuration and Credentials](Configuration-and-Credentials) |
 
 Credential changes never move a number: the PK/PD and ML layers are seeded and local, and the
 prompt hash, cache-hit flag and provider name are recorded per observation. Reproducibility is
@@ -279,13 +283,13 @@ host or write access to the repository.
 
 The defaults are safe for a laptop; a shared deployment needs more.
 
-- Keep the offline LLM provider (or a provider you control) and never commit `.env` or
+* Keep the offline LLM provider (or a provider you control) and never commit `.env` or
   `terraform.tfvars`.
-- Keep the Studio on loopback; put the Databricks job and Unity Catalog permissions in front
+* Keep the Studio on loopback; put the Databricks job and Unity Catalog permissions in front
   of shared access instead of exposing `--host`.
-- Keep `tracking.strict` and storage paths inside a directory whose contents you are willing
+* Keep `tracking.strict` and storage paths inside a directory whose contents you are willing
   to treat as sensitive-looking — traces and caches contain generated clinical narratives.
-- Review `terraform plan` output for grants, bucket policies and public-access blocks before
+* Review `terraform plan` output for grants, bucket policies and public-access blocks before
   every apply, and enable the lifecycle/retention settings you intend to rely on.
 
 ---

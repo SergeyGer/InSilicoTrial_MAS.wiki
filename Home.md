@@ -1,5 +1,12 @@
 # InSilicoTrial MAS — technical documentation
 
+> **Audience** · everyone
+> **Answers** · orientation: what this wiki covers and where to start
+> **Verified** · 2026-10-23, v1.0.0 — see the [documentation map](Documentation-Map)
+
+Start with the **[documentation map](Documentation-Map)** if you are looking for a specific
+answer, or read on for the tour.
+
 **A multi-agent platform that simulates a clinical trial on a synthetic cohort of
 digital-twin patients and returns an auditable go/no-go readout.**
 

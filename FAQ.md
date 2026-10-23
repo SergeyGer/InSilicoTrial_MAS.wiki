@@ -1,5 +1,9 @@
 # FAQ
 
+> **Audience** · everyone
+> **Answers** · short answers to the questions that come up most
+> **Verified** · 2026-10-23, v1.0.0 — see the [documentation map](Documentation-Map)
+
 Short, direct answers. Every claim here is checkable in the repository; the page that goes
 deeper is linked at the end of each answer.
 

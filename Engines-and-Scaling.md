@@ -1,5 +1,9 @@
 # Engines and Scaling
 
+> **Audience** · developers, operators
+> **Answers** · sequential, process-pool and Spark engines, and why they agree
+> **Verified** · 2026-10-23, v1.0.0 — see the [documentation map](Documentation-Map)
+
 InSilicoTrial MAS ships three interchangeable execution engines behind one interface.
 The design constraint is unusual and worth stating plainly: the same agent code must
 produce the same numbers in a single process, in a process pool and on a Spark cluster,

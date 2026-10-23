@@ -1,5 +1,9 @@
 # Contributing and Development
 
+> **Audience** · contributors
+> **Answers** · local setup, conventions and the pull-request process
+> **Verified** · 2026-10-23, v1.0.0 — see the [documentation map](Documentation-Map)
+
 This page is the practical guide to working on InSilicoTrial MAS: how to bootstrap, how the
 repository is laid out, the standards a patch is held to, the evidence a scientific change
 must carry, the release process, and how to regenerate the artefacts that are checked into the
@@ -67,7 +71,7 @@ insilico-trial demo --patients 200 --epochs 3   # offline end-to-end run into ar
 
 ## 3. Repository layout
 
-```
+```text
 src/insilico_trial_mas/
   agents/           protocol · patient (persona) · biostatistician
   ml/               pk_pd · physiology (mechanistic + ridge) · training · registry
@@ -104,7 +108,7 @@ Dockerfile  docker-compose.yml  .dockerignore
 
 ## 4. Coding standards
 
-**Language and style**
+### Language and style
 
 - All code, comments, docstrings, commit messages and documentation are in English.
 - Every module starts with `from __future__ import annotations` and a docstring that says what
@@ -121,7 +125,7 @@ Dockerfile  docker-compose.yml  .dockerignore
   `warn_unused_ignores = true`). Do not silence a real type error with `# type: ignore`; fix the
   annotation or narrow the type.
 
-**Logging and output**
+### Logging and output
 
 | Rule | Detail |
 | --- | --- |
@@ -133,13 +137,13 @@ Dockerfile  docker-compose.yml  .dockerignore
 
 The two "never log" rules are security controls with tests behind them; see [Security](Security).
 
-**Errors**
+### Errors
 
 Raise the typed exceptions in `errors.py` — `SimulationError`, `ProtocolValidationError`,
 `ConfigurationError`, `LLMProviderError`. The CLI maps them to exit codes, so a new failure mode
 should not arrive as a bare `RuntimeError`.
 
-**Dependencies**
+### Dependencies
 
 | Rule | Detail |
 | --- | --- |
@@ -148,7 +152,7 @@ should not arrive as a bare `RuntimeError`.
 | Optional stacks stay optional | `spark`, `llm`, `tracking`, `ml` extras, imported lazily so `pyspark`, `mlflow` and `langchain` remain optional |
 | Test-only tooling | Goes in the `dev` extra; Dependabot proposes bumps, a human reviews them |
 
-**Determinism and data contracts**
+### Determinism and data contracts
 
 - Never use a global or unseeded RNG. Every stochastic draw comes from
   `reproducibility.rng_for(seed, run_id, patient_id, epoch, purpose)` or `stable_hash(...)`, so
@@ -240,7 +244,7 @@ chore(deps): bump pandas to 2.2
 Keep the subject under ~72 characters, explain the *why* in the body, reference the issue
 (`Refs #123`, `Closes #123`), and put no emoji in commit messages.
 
-**Pull requests**
+### Pull requests
 
 - One logical change per pull request; split refactors from behaviour changes.
 - Branch from `main` with a descriptive name (`git switch -c fix/spark-empty-partition-schema`).

@@ -1,5 +1,9 @@
 # Reproducibility
 
+> **Audience** · scientists, auditors
+> **Answers** · seeding, digests, replay and bit-identical runs
+> **Verified** · 2026-10-23, v1.0.0 — see the [documentation map](Documentation-Map)
+
 In this platform reproducibility is a structural property, not a convention. No agent
 consumes a shared random stream; every stochastic draw is derived from an explicit tuple
 of identifiers through one hash function. That is what allows the sequential engine, the
@@ -22,7 +26,7 @@ Sources: `src/insilico_trial_mas/reproducibility.py`, `src/insilico_trial_mas/st
 
 | Function | Behaviour |
 | --- | --- |
-| `stable_seed(*parts, bits=63)` | `int.from_bytes(sha256("|".join(str(part) for part in parts)).digest()[:8], "big") % (2**bits)`. A deterministic non-negative integer seed from arbitrary parts. |
+| `stable_seed(*parts, bits=63)` | `int.from_bytes(sha256(sep.join(str(part) for part in parts)).digest()[:8], "big") % (2**bits)`, where `sep = "\|"`. A deterministic non-negative integer seed from arbitrary parts. |
 | `rng_for(*parts, bits=63)` | `numpy.random.default_rng(stable_seed(*parts, bits=bits))`. |
 | `stable_hash(*parts, length=16)` | The short hex digest used for ids, prompt hashes and cache keys. |
 
@@ -139,7 +143,7 @@ on a laptop and on a cluster.
 
 Layout:
 
-```
+```text
 <root>/<schema>/<table>/_version=000001/part-00000.parquet
 <root>/<schema>/<table>/_version=000002/<partition>=<value>/part-00000.parquet
 <root>/<schema>/<table>/_manifest.json
@@ -205,7 +209,7 @@ tracking and disables the LLM cache, runs the pipeline twice under the run id
 runs. On a mismatch it prints up to three differing rows, counts the differing rows and
 exits non-zero. On success it prints:
 
-```
+```text
 reproducibility check for INS-HTN-201 (2000 rows)
   identical: True
 ```

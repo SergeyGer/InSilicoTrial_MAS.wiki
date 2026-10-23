@@ -1,5 +1,9 @@
 # Agents
 
+> **Audience** · developers, science
+> **Answers** · what each agent owns, and the contracts between them
+> **Verified** · 2026-10-23, v1.0.0 — see the [documentation map](Documentation-Map)
+
 InSilicoTrial MAS has three agent roles. They share one immutable `AgentContext`, derive from
 `BaseAgent` (`agents/base.py`) and exchange typed messages. This page documents each role, the
 message contracts and the life of one patient across the epochs of a trial.

@@ -1,5 +1,9 @@
 # Docker and Compose
 
+> **Audience** · developers, operators
+> **Answers** · build the four image targets, run the stack, ports and volumes
+> **Verified** · 2026-10-23, v1.0.0 — see the [documentation map](Documentation-Map)
+
 The container wraps the whole platform — CLI, report templates, example profiles
 and the engine hooks — into one image that needs no Python, no JVM and no
 credentials on the host. It is the fastest way to try the platform, and it is what

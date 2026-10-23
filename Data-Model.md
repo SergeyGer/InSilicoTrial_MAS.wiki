@@ -1,5 +1,9 @@
 # Data Model
 
+> **Audience** · data engineers
+> **Answers** · medallion tables, contracts, lineage and time travel
+> **Verified** · 2026-10-23, v1.0.0 — see the [documentation map](Documentation-Map)
+
 This page is the table-level contract of InSilicoTrial MAS: the medallion layers, every table and
 column the code actually writes, the JSON payload columns and why they exist, the versioning and
 time-travel semantics of both storage backends, and the export formats. Column lists come from the
@@ -104,7 +108,7 @@ Type mapping used by the writers: `string` → pandas `object` (NaN → `""`) / 
 | 30 | `n_adverse_events` | int | Length of the decoded `adverse_events_json` after LLM merging |
 | 31 | `adverse_events_json` | string | JSON array of event objects |
 | 32 | `symptoms_json` | string | JSON array of parsed `SymptomReport` objects |
-| 33 | `symptom_summary` | string | `term (G<n>)` joined by `; `, sorted by descending grade, 480-char cap |
+| 33 | `symptom_summary` | string | `term (G<n>)` joined by `;`, sorted by descending grade, 480-char cap |
 | 34 | `discontinued` | bool | True from the epoch a discontinuation rule fires, and later |
 | 35 | `discontinuation_reason` | string | `CTCAE grade <n> adverse event` or the withdrawal reason |
 | 36 | `adherence_intent` | string | `continue` / `unsure` / `discontinue` from the persona answer |

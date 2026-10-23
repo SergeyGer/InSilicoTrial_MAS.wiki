@@ -1,5 +1,9 @@
 # Roadmap
 
+> **Audience** · maintainers, users
+> **Answers** · what is planned next and why
+> **Verified** · 2026-10-23, v1.0.0 — see the [documentation map](Documentation-Map)
+
 The roadmap is written as three horizons — near, mid and long term — and every item states
 **what it unlocks for a user**, not only what it is. Each row also names the entry point in the
 code, because the platform is deliberately layered so that most work can be done without

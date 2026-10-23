@@ -1,5 +1,9 @@
 # Getting Started
 
+> **Audience** · new users, reviewers
+> **Answers** · install, run the first trial, read the output
+> **Verified** · 2026-10-23, v1.0.0 — see the [documentation map](Documentation-Map)
+
 InSilicoTrial MAS runs a complete in-silico clinical trial end to end: a synthetic
 cohort, one Patient Persona Agent per participant, a Protocol Agent that screens,
 randomises and titrates, and a Biostatistician Agent that produces the readout.
@@ -183,7 +187,7 @@ WSL notes that matter in practice:
 A run writes two things: a **run directory** under `output_dir`, and the
 **medallion lake** at `storage.local_root` (default `artifacts/lake`).
 
-```
+```text
 artifacts/demo/
   llm_cache.jsonl                      # prompt cache, reused by later runs
   traces/llm_traces.jsonl              # one JSON line per LLM span
@@ -234,7 +238,7 @@ make check                    # 3. lint, types and the fast test suite
 
 `env-check` is presence-only and never prints a credential value:
 
-```
+```text
 InSilicoTrial MAS - environment checklist
   python            : <version> (<platform> <release>)
   cpu / memory      : <cores> cores / <memory> GB

@@ -1,5 +1,9 @@
 # User Interface
 
+> **Audience** · analysts, reviewers
+> **Answers** · the dashboard sections and the live Studio
+> **Verified** · 2026-10-23, v1.0.0 — see the [documentation map](Documentation-Map)
+
 The platform has two user-facing surfaces and no front-end build step:
 
 * a **readout dashboard** — one self-contained HTML file per run, with inline SVG charts,
@@ -33,7 +37,7 @@ by `scripts/capture_media.py` from a 400-patient, 6-visit demo run.</sub>
 insilico-trial dashboard --run artifacts/<RUN-ID>            # -> <run>/report/dashboard.html
 insilico-trial dashboard --run artifacts/                    # newest run inside a directory
 insilico-trial dashboard --run <dir> --out board.html --open --json
-```
+```text
 
 From Python:
 
@@ -171,7 +175,7 @@ encoder.
 
 ### Run lifecycle and the progress stream
 
-```
+```text
 queued → configuring → protocol → cohort → screening → simulate → silver-write
        → analysis → report → gold → tracking → dashboard → done
                                                        ↘ error

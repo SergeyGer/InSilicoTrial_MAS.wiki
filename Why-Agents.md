@@ -1,5 +1,9 @@
 # Why Agents
 
+> **Audience** · product, science
+> **Answers** · why three agents instead of one pipeline
+> **Verified** · 2026-10-23, v1.0.0 — see the [documentation map](Documentation-Map)
+
 This page is the architectural argument for the agent boundary in InSilicoTrial MAS: which
 requirements force three separate decision-making actors, where agents are deliberately **not**
 used, and what would break if the boundary were collapsed into a single simulation loop.

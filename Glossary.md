@@ -1,5 +1,9 @@
 # Glossary
 
+> **Audience** · everyone
+> **Answers** · the vocabulary used across the code and the docs
+> **Verified** · 2026-10-23, v1.0.0 — see the [documentation map](Documentation-Map)
+
 Definitions written for a mixed audience — clinical, statistical, data-platform and
 engineering — with a note on how each term is used *in this project*. Where a term has a
 specific implementation here, the module or table is named so the definition can be checked

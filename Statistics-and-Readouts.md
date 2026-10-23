@@ -1,5 +1,9 @@
 # Statistics and Readouts
 
+> **Audience** · statisticians, medical writers
+> **Answers** · endpoints, tests, intervals and the structure of a readout
+> **Verified** · 2026-10-23, v1.0.0 — see the [documentation map](Documentation-Map)
+
 This page documents the inference layer: how a simulated trial becomes endpoints, estimates,
 confidence intervals, multiplicity-adjusted p-values, DSMB evaluations and submission-shaped
 exports.

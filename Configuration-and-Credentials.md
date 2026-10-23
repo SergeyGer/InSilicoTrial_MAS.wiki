@@ -1,5 +1,9 @@
 # Configuration and Credentials
 
+> **Audience** · developers, operators
+> **Answers** · settings precedence, credentials and secrets
+> **Verified** · 2026-10-23, v1.0.0 — see the [documentation map](Documentation-Map)
+
 Two questions come up first when someone adopts the platform: *where do my
 settings go?* and *where do my keys go?* The answers are deliberately narrow —
 YAML profiles plus `INSILICO_*` overrides for the first, standard SDK credential
@@ -91,7 +95,7 @@ against each other before a run starts.
 
 ## 3. The environment variable grammar
 
-```
+```text
 INSILICO_<SECTION>__<FIELD>      # nested field, double underscore separates the levels
 INSILICO_<FIELD>                 # top-level field, no separator
 ```
@@ -108,7 +112,7 @@ Rules, as implemented in `config.py::_env_overrides`:
 
 Top-level fields that may be set without a section prefix:
 
-```
+```text
 protocol_path  n_patients  n_cohorts  seed  epochs  llm_mode  llm_sample_rate
 llm_trigger_grade  output_dir  include_baseline_epoch  export_cdisc
 export_dashboard  report_formats  strict_engines  max_patients
@@ -232,7 +236,7 @@ When the selected provider needs credentials and none are found, the platform do
 not fail silently. `missing_credentials_hint` produces an actionable message that
 names every accepted variable *and* the way out:
 
-```
+```text
 llm.provider='bedrock' is configured but no credentials were detected.
 Provide one of: AWS_ACCESS_KEY_ID + AWS_SECRET_ACCESS_KEY, AWS_PROFILE (a named profile in
 ~/.aws/credentials), AWS_ROLE_ARN (+ AWS_WEB_IDENTITY_TOKEN_FILE) for IRSA/EKS, the EC2

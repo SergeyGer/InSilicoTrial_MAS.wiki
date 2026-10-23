@@ -1,5 +1,9 @@
 # Pharmacology and Models
 
+> **Audience** · scientists
+> **Answers** · PK/PD, Emax and adverse-event models with their parameters
+> **Verified** · 2026-10-23, v1.0.0 — see the [documentation map](Documentation-Map)
+
 This page documents the quantitative core: pharmacokinetics, the pharmacodynamic link, the
 adverse-event model and the learned residual head, with the calibration procedure and the evidence
 that each part behaves as advertised. Nothing here is a pharmacological claim about a real compound.
