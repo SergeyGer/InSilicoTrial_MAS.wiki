@@ -18,13 +18,14 @@ verified, so you can judge freshness before reading.
 | Understand how endpoints, tests and intervals are computed | [Statistics and Readouts](Statistics-and-Readouts) |
 | Understand the tables, lineage and time travel | [Data Model](Data-Model) |
 | Trust that two runs produce the same numbers | [Reproducibility](Reproducibility) · [Testing and Verification](Testing-and-Verification) |
-| Keep an LLM from distorting the results | [LLM quality and guardrails](https://github.com/SergeyGer/InSilicoTrial_MAS/blob/main/docs/LLM_QUALITY.md) |
+| Keep an LLM from distorting the results | [LLM quality and guardrails](LLM-Quality-and-Guardrails) |
 | Read the dashboard or drive the live Studio | [User Interface](User-Interface) |
 | Choose an engine or scale a run | [Architecture](Architecture) · [Engines and Scaling](Engines-and-Scaling) |
 | Deploy to Databricks on AWS | [Deployment on Databricks and AWS](Deployment-Databricks-AWS) |
 | Diagnose a failure | [Observability and Troubleshooting](Observability-and-Troubleshooting) · [FAQ](FAQ) |
 | Review security or the dependency posture | [Security](Security) |
 | Know what the results may and may not be used for | [Ethics and Limitations](Ethics-and-Limitations) |
+| Look up a term | [Glossary](Glossary) |
 | Contribute a change | [Contributing and Development](Contributing-and-Development) |
 | See what is planned | [Roadmap](Roadmap) |
 
@@ -35,7 +36,7 @@ verified, so you can judge freshness before reading.
 | **Start** | Getting Started, Docker and Compose, Configuration and Credentials | Someone running the platform for the first time |
 | **Understand the science** | Why Agents, Agents, Pharmacology and Models, Statistics and Readouts, Data Model, Reproducibility | Scientists and reviewers checking the method |
 | **Operate the platform** | Architecture, Engines and Scaling, Deployment on Databricks and AWS, Observability and Troubleshooting, User Interface, LLM Integration | Engineers running it in production |
-| **Assurance and project** | Testing and Verification, Security, Ethics and Limitations, Roadmap, Contributing and Development | Reviewers and contributors |
+| **Assurance and project** | Testing and Verification, Security, LLM Quality and Guardrails, Ethics and Limitations, Roadmap, Contributing and Development | Reviewers and contributors |
 
 Reference material that is not a wiki page: [README](https://github.com/SergeyGer/InSilicoTrial_MAS#readme)
 (product overview), [docs index](https://github.com/SergeyGer/InSilicoTrial_MAS/blob/main/docs/README.md)

@@ -32,6 +32,7 @@
 
 * [Testing and Verification](Testing-and-Verification)
 * [Security](Security)
+* [LLM quality and guardrails](LLM-Quality-and-Guardrails)
 * [Ethics and Limitations](Ethics-and-Limitations)
 * [Roadmap](Roadmap)
 * [Contributing and Development](Contributing-and-Development)
@@ -40,5 +41,6 @@
 
 [Repository](https://github.com/SergeyGer/InSilicoTrial_MAS) ·
 [README](https://github.com/SergeyGer/InSilicoTrial_MAS#readme) ·
-[LLM quality](https://github.com/SergeyGer/InSilicoTrial_MAS/blob/main/docs/LLM_QUALITY.md) ·
+[Docs index](https://github.com/SergeyGer/InSilicoTrial_MAS/blob/main/docs/README.md) ·
+[Live readout](https://sergeyger.github.io/InSilicoTrial_MAS/) ·
 [Issues](https://github.com/SergeyGer/InSilicoTrial_MAS/issues)
