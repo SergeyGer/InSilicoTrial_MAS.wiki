@@ -18,6 +18,16 @@ touching the rest:
 | New statistics | `stats/` |
 | New governance | `governance/`, `terraform/` |
 
+Every near- and mid-term item below is tracked as a GitHub issue, so the wiki keeps the
+rationale and the issue tracker keeps the acceptance criteria:
+
+| Horizon | Issues |
+| --- | --- |
+| Near term | [#28](https://github.com/SergeyGer/InSilicoTrial_MAS/issues/28) Spark 4.x, [#29](https://github.com/SergeyGer/InSilicoTrial_MAS/issues/29) sparse PK sampling, [#30](https://github.com/SergeyGer/InSilicoTrial_MAS/issues/30) ANCOVA, [#31](https://github.com/SergeyGer/InSilicoTrial_MAS/issues/31) dropout and missing data, [#32](https://github.com/SergeyGer/InSilicoTrial_MAS/issues/32) subgroup filters, [#33](https://github.com/SergeyGer/InSilicoTrial_MAS/issues/33) Kaplan-Meier (good first issue) |
+| Mid term | [#34](https://github.com/SergeyGer/InSilicoTrial_MAS/issues/34) two-compartment and TMDD, [#35](https://github.com/SergeyGer/InSilicoTrial_MAS/issues/35) Bayesian escalation, [#36](https://github.com/SergeyGer/InSilicoTrial_MAS/issues/36) partial adherence, [#37](https://github.com/SergeyGer/InSilicoTrial_MAS/issues/37) time-to-event endpoints, [#38](https://github.com/SergeyGer/InSilicoTrial_MAS/issues/38) external control arms, [#39](https://github.com/SergeyGer/InSilicoTrial_MAS/issues/39) LLM evaluation harness |
+| Long term | [#40](https://github.com/SergeyGer/InSilicoTrial_MAS/issues/40) one tracker for the seven lakehouse and regulated-workflow items |
+| Beyond the roadmap | [#41](https://github.com/SergeyGer/InSilicoTrial_MAS/issues/41) design-space explorer, [#42](https://github.com/SergeyGer/InSilicoTrial_MAS/issues/42) reproduce a published trial, [#43](https://github.com/SergeyGer/InSilicoTrial_MAS/issues/43) parameter sensitivity analysis |
+
 The authoritative source for the tables below is the roadmap section of
 [README.md](https://github.com/SergeyGer/InSilicoTrial_MAS/blob/main/README.md); this page adds
 the rationale, the sequencing and the user-facing value. Items marked **good first issue** are
