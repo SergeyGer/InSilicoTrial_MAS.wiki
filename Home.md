@@ -80,3 +80,7 @@ flowchart LR
 <sub>Every page in this wiki states facts that can be checked in the repository: file
 paths, commands, test names and measured numbers. Where something is illustrative or
 not production-ready, the page says so explicitly.</sub>
+
+## Watch it first
+
+A [90-second demo](https://github.com/SergeyGer/InSilicoTrial_MAS/blob/main/docs/media/insilico-trial-demo.mp4) shows a real session.
